@@ -1,3 +1,3 @@
 # Appointment
 
-## Appointment is a service for make user and salon appointments.
+## Appointment is a service for make users and salons appointments.
