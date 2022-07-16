@@ -42,4 +42,23 @@ MONGO_PASSWORD=password
 REDIS_PASSWORD=password
 SPLUNK_PASSWORD=password
 ~~~
+## How to run project?
+### execute:
+~~~make
+make docker
+~~~
+## What was used in project?
+
+* Golang
+* Docker
+* Redis
+* MongoDB
+* RabbitMQ
+* Splunk
+
+## Which are endpoints?
+
+[Postman Collection](https://www.getpostman.com/collections/91e8f9483affdc1273fe)
+
+
 
