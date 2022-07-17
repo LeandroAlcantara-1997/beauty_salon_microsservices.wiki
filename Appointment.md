@@ -67,7 +67,7 @@ make docker
 ### Here are endpoints examples, import in your Postman:
 [Postman Collection](https://www.getpostman.com/collections/91e8f9483affdc1273fe)
 
-Access [swagger documentation](http://localhost:8080/swagger/index.html#/) with application or copy file swagger.yml and paste in [swagger editor](https://editor.swagger.io/)
+Access [swagger documentation](http://localhost:8080/swagger/index.html#/) with application or copy file [swagger.yml](https://github.com/LeandroAlcantara-1997/beauty_salon_microsservices/blob/main/appointments/docs/swagger.yaml) and paste in [swagger editor](https://editor.swagger.io/)
 
 ## Messages accepted by the broker
 ### ***The queues must have already been created to be used***
