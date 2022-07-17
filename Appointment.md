@@ -34,7 +34,7 @@ DD_SERVICE="andaime"
 DD_WITH_PROFILER=falso
 ~~~
 
-## Service docker's envs
+## Service's docker envs must be create a file .env in folder build:
 
 ~~~env
 MONGO_USER=
