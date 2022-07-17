@@ -70,7 +70,7 @@ make docker
 Access [swagger documentation](http://localhost:8080/swagger/index.html#/) with application or copy file swagger.yml and paste in [swagger editor](https://editor.swagger.io/)
 
 ## Messages accepted by the broker
-### ***the queues must have already been created to be used***
+### ***The queues must have already been created to be used***
 ### Queue create-appointment example:
 ~~~message
 {
