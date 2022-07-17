@@ -71,7 +71,7 @@ Access [swagger documentation](http://localhost:8080/swagger/index.html#/) with 
 
 ## Messages accepted by the broker
 ### ***The queues must have already been created to be used***
-### Queue create-appointment example:
+### Message Queue create-appointment example:
 ~~~message
 {
     "user_id": 1,
@@ -80,7 +80,7 @@ Access [swagger documentation](http://localhost:8080/swagger/index.html#/) with 
 }
 ~~~
 
-### Queue make-appointment example:
+### Message Queue make-appointment example:
 ~~~message
 {
     "id": "62b65300e1d7eab1ea9a681d",
