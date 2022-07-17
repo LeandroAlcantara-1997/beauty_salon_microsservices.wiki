@@ -3,7 +3,7 @@
 ## Appointment is a service for make users and salons appointments.
 
 ## Setup env variables in file application.env into folder env:
-### Some envs have to be setups in externals tools, how RabbitMQ and Splunk.
+### Some envs must have to be setups in externals tools, how RabbitMQ and Splunk.
 ~~~env
 API_HOST_PORT="0.0.0.0:8080"
 API_GRACEFUL_WAIT_TIME="30s"
@@ -47,6 +47,7 @@ SPLUNK_PASSWORD=
 2. Setup Broker for receive messages 
 3. Setup Splunk for receive events
 4. Splunk and RabbitMQ must be up in the air
+5. Splunk must have ssl turned off to capture events
 
 ### execute:
 ~~~make
