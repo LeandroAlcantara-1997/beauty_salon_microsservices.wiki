@@ -7,4 +7,4 @@
 
 ## Architecture
 
-![beauty_architecture](doc/beauty.jpg)
+![beauty_architecture](https://github.com/LeandroAlcantara-1997/beauty_salon_microsservices/blob/main/doc/beauty.jpg)
