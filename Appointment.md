@@ -43,6 +43,11 @@ REDIS_PASSWORD=
 SPLUNK_PASSWORD=
 ~~~
 ## How to run project?
+1. Setup envs in folder envs and build
+2. Setup Broker for receive messages 
+3. Setup Splunk for receive events
+4. Splunk and RabbitMQ must be up in the air
+
 ### execute:
 ~~~make
 make docker
@@ -58,7 +63,26 @@ make docker
 
 ## Which are endpoints?
 
+### Here are endpoints examples, import in your Postman:
 [Postman Collection](https://www.getpostman.com/collections/91e8f9483affdc1273fe)
 
+Access [swagger documentation](http://localhost:8080/swagger/index.html#/) with application or copy file swagger.yml and paste in [swagger editor](https://editor.swagger.io/)
 
+## Messages accepted by the broker
+### ***the queues must have already been created to be used***
+### Queue create-appointment example:
+~~~message
+{
+    "user_id": 1,
+    "salon_id": 1,
+    "appointment_date": "2022-06-23T21:12:02.000000001Z"
+}
+~~~
 
+### Queue make-appointment example:
+~~~message
+{
+    "id": "62b65300e1d7eab1ea9a681d",
+    "user_id": 3
+}
+~~~
