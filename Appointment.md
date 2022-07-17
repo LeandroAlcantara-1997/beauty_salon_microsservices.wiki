@@ -87,3 +87,5 @@ Access [swagger documentation](http://localhost:8080/swagger/index.html#/) with 
     "user_id": 3
 }
 ~~~
+
+## **Look at project progress on [kanban board](https://github.com/LeandroAlcantara-1997/beauty_salon_microsservices/projects/1)**
