@@ -37,10 +37,10 @@ DD_WITH_PROFILER=falso
 ## Service docker's envs
 
 ~~~env
-MONGO_USER=root
-MONGO_PASSWORD=password
-REDIS_PASSWORD=password
-SPLUNK_PASSWORD=password
+MONGO_USER=
+MONGO_PASSWORD=
+REDIS_PASSWORD=
+SPLUNK_PASSWORD=
 ~~~
 ## How to run project?
 ### execute:
