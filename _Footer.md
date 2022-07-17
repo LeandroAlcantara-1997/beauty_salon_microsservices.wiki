@@ -4,3 +4,7 @@
 * [Appointment](https://github.com/LeandroAlcantara-1997/beauty_salon_microsservices/wiki/Appointment)
 * User
 * Salon
+
+## Architecture
+
+![beauty_architecture](doc/beauty.jpg)
