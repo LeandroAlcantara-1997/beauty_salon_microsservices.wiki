@@ -1,6 +1,6 @@
 # Appointment
 
-## Appointment is a service for make users and salons appointments.
+## ***Appointment is a service for make users and salons appointments.***
 
 ## Setup env variables in file application.env into folder env:
 ### Some envs must have to be setups in externals tools, how RabbitMQ and Splunk.
